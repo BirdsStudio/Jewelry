@@ -1,0 +1,31 @@
+provider: yaml
+
+price:
+  CHAO_BI: 10
+  TONG_BI: 10
+text:
+  limit: "已到达饰品佩戴数量上限"
+  player_not_exists: "玩家不存在"
+  jewelry_not_exists: "饰品不存在"
+  buy_successful: "购买饰品@jewelry成功"
+  not_enough: "你没有足够的货币购买饰品@jewelry"
+  cannot_buy: "你不能购买非出售饰品@jewelry"
+  already_buy: "你已经购买过饰品@jewelry"
+  status_yes: "已拥有"
+  status_no: "未拥有"
+  status_dressed: "已佩戴"
+  inventory_no: "你没有饰品@jewelry"
+  disable: "已卸下饰品@jewelry"
+  enable: "已佩戴饰品@jewelry"
+  button: "@jewelry [@status]"
+  button_shop: "@jewelry 花费: @priceG币"
+  title_my: "我的饰品"
+  title_shop: "购买饰品"
+  timeout: "[饰品] 你的@jewelry饰品已过期"
+
+mysql:
+  ip: localhost
+  port: 3306
+  database: "database"
+  username: "username"
+  password: "password"
